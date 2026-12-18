@@ -1,3 +1,9 @@
+/*
+Leetcode - 11
+TC - O(N)
+SC - O(1)
+Find the maxarea using two pointers
+*/
 class Solution {
 public:
     int maxArea(vector<int>& height) {
