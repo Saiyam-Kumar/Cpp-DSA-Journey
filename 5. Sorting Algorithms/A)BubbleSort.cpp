@@ -6,7 +6,7 @@ Approach
 4. After every pass, the largest element reaches its correct position at the end.
 5. Use isSwap to check whether any swapping happened. If no swap occurs, the array is already sorted, so return early.
 
-TC => O(n) and SC => O(1) inplace sorting
+TC => O(n2) and SC => O(1) inplace sorting
 */
 
 #include<iostream>
