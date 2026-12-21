@@ -1,4 +1,12 @@
-
+/*
+#include <cctype>
+isalnum(ch)	Checks whether character is alphabet or digit.
+isalpha(ch)	Checks whether character is an alphabet.
+isdigit(ch)	Checks whether character is a digit.
+tolower(ch)	Converts character to lowercase.
+toupper(ch)	Converts character to uppercase.
+isspace(ch)	Checks whether character is whitespace.
+*/
 #include<iostream>
 #include<string>
 #include<algorithm>
