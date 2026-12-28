@@ -18,7 +18,7 @@ My DSA learning journey, organised topic by topic. Every folder holds **my own c
 
 ## 🗺️ Roadmap
 
-### 🟢 Foundations
+### Foundations
 | # | Topic |
 |:-:|:--|
 | `01` | 🌱 [**Basics**](./01.%20Basics) |
@@ -30,7 +30,7 @@ My DSA learning journey, organised topic by topic. Every folder holds **my own c
 | `07` | ➗ [**Maths for DSA**](./07.%20Maths%20for%20DSA) |
 | `08` | 🧮 [**2D Arrays**](./08.%202D%20Arrays) |
 
-### 🟡 Core Concepts
+### Core Concepts
 | # | Topic |
 |:-:|:--|
 | `09` | 🔁 [**Recursion**](./09.%20Recursion) |
@@ -40,7 +40,7 @@ My DSA learning journey, organised topic by topic. Every folder holds **my own c
 | `13` | 💰 [**Greedy Algorithms**](./13.%20Greedy%20Algorithms) |
 | `14` | 🪟 [**Sliding Window**](./14.%20Sliding%20Window) |
 
-### 🔴 Advanced
+### Advanced
 | # | Topic |
 |:-:|:--|
 | `15` | 🌳 [**Binary Trees**](./15.%20Binary%20Trees) |
