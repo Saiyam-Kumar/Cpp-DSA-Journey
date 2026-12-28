@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=DSA%20Journey&fontSize=70&animation=fadeIn&desc=From%20Basics%20to%20Dynamic%20Programming&descAlignY=60" width="100%" alt="DSA Journey" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=DSA%20Journey&fontSize=60&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=From%20Basics%20to%20Dynamic%20Programming&descSize=20&descAlignY=58" width="100%" alt="DSA Journey" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Learn.+Code.+Debug.+Repeat.;Solving+LeetCode%2C+topic+by+topic)](https://git.io/typing-svg)
 
